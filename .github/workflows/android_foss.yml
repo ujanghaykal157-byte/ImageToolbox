@@ -61,3 +61,4 @@ jobs:
 
       - name: Delete FOSS APKs
         run: rm -rf app/build/outputs/apk/foss
+        
